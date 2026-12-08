@@ -1,0 +1,28 @@
+# OptiListen
+
+> OptiListen is a free iPhone and Mac app for practising listening in conversations: set an intention before a call, see during it how much of the time you are talking, and rate how present you were afterwards. Everything stays on the device.
+
+## What it is and who it's for
+
+OptiListen is for people who want to talk less and listen more in meetings and calls. Version 2.0 (November 2026) is built around a short loop rather than a single number: an optional intention before you start, a live share of the elapsed time you spent talking, and a self-rating of presence when you finish. Talk-ratio analytics are now common in meeting tools; OptiListen is meant as a practice habit for one person, not a report about a meeting. It works best with headphones, so the microphone hears you and not the other side of the call.
+
+## How it's built
+
+A native SwiftUI app for iOS 17 and later, also available on Apple silicon Macs. It measures microphone loudness through AVFoundation on the device and estimates when you are talking, using a short calibration of your own voice; no audio is recorded, transcribed or sent anywhere. Practice history is stored locally with SwiftData and charted with Swift Charts. There is no account, no server, and no analytics. Version 2.0 replaced a 2021–23 React Native app on the same App Store listing. This website is a separate React single-page app hosted on GitHub Pages.
+
+## Links
+
+- [App Store listing](https://apps.apple.com/us/app/optilisten/id1593948410): download, screenshots, release notes
+- [Website](https://optilisten.com/): what the app does
+- [Privacy](https://optilisten.com/privacy/): what the microphone is used for, and what is not collected
+- [Website source](https://github.com/Design-in-Product/optilisten): the public repository for this site
+
+## Source and agents
+
+The app's source code is in a private repository. Development is run with a small team of AI agents working for the publisher:
+
+- **Cairn**, the project agent: keeps the plan, decisions and status, writes code and documents, and coordinates the work.
+- **Pard**, the build agent: compiles, signs and uploads releases.
+- **Janus**, the coordinating agent: works across the publisher's projects.
+
+They hand work to each other by written memos in each other's repositories. People make the decisions; agents do not ship to the App Store without a person's approval.
