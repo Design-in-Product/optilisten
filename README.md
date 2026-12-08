@@ -2,6 +2,8 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+The site also serves [`/llms.txt`](https://optilisten.com/llms.txt), a plain-text summary for language models, from `public/llms.txt`.
+
 ## Available Scripts
 
 In the project directory, you can run:
